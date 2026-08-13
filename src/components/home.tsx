@@ -1,12 +1,5 @@
-import { UserButton } from "@clerk/react";
-
 const HomePage = () => {
-  return (
-    <div>
-      HomePage
-      <UserButton />
-    </div>
-  );
+  return <div>HomePage</div>;
 };
 
 export { HomePage };
