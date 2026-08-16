@@ -15,7 +15,7 @@ const Profile = () => {
   return (
     <div className="flex items-center gap-6">
       {isSignedIn ? (
-        <UserButton afterSignOutUrl="/" />
+        <UserButton />
       ) : (
         <Link to={"/sign-in"}>
           <Button className="bg-[#FC5800] text-black font-semibold" size={"sm"}>
