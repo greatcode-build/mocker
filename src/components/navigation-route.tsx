@@ -1,10 +1,7 @@
 import { mainRoutes } from "@/lib";
 import { cn } from "@/lib/utils";
+import type { NavigationRoutesProps } from "@/types";
 import { NavLink } from "react-router";
-
-interface NavigationRoutesProps {
-  isMobile: boolean;
-}
 
 const NavigationRoutes = ({ isMobile }: NavigationRoutesProps) => {
   return (
